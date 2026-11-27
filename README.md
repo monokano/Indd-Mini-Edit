@@ -4,6 +4,10 @@
 
 macOS用デスクトップアプリ
 
+## ダウンロード
+
+[Indd-Mini-Edit-202.zip](https://github.com/monokano/Indd-Mini-Edit/releases/download/2.0.2/Indd-Mini-Edit-202.zip)
+
 ## 用途
 
 Indd Mini-Edit は、Adobe InDesign での日本語入力を補助するアプリです。InDesign の本文に直接打ち込む代わりに、画面の下端に出る細長い入力バーで文字を入力して推敲し、できあがったらキー操作ひとつで InDesign の選択範囲へ入力します。入力バーは InDesign を最前面にしたまま使えるので、InDesign の画面を見ながら、そのまま日本語を入力できます。
