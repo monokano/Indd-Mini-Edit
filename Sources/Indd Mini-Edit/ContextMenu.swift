@@ -83,6 +83,7 @@ extension InputPanelController: NSMenuItemValidation {
 
         menu.addItem(item(String(localized: "About Indd Mini-Edit"), #selector(showAbout(_:))))
         menu.addItem(item(String(localized: "Help"), #selector(showHelp(_:))))
+        menu.addItem(item(String(localized: "Check for Updates…"), #selector(checkForUpdates(_:))))
         menu.addItem(.separator())
 
         // 文字サイズ ▸
@@ -182,6 +183,11 @@ extension InputPanelController: NSMenuItemValidation {
     /// ヘルプウインドウ（HelpWindowController）。About と同じく自アプリをアクティブにして前面に出す。
     @objc private func showHelp(_ sender: NSMenuItem) {
         HelpWindowController.shared.show()
+    }
+
+    /// GitHub の最新リリースと照合する（AppUpdate.swift）。
+    @objc private func checkForUpdates(_ sender: NSMenuItem) {
+        UpdateChecker.check(inputPanel: self)
     }
 
     @objc private func selectFontSize(_ sender: NSMenuItem) {

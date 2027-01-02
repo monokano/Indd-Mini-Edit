@@ -283,7 +283,7 @@
 				CODE_SIGN_ENTITLEMENTS = "Indd Mini-Edit/Indd Mini-Edit.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 28;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = C9U3E9EBLM;
 				ENABLE_APP_SANDBOX = NO;
@@ -293,13 +293,13 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Indd Mini-Edit sends Apple events to Adobe InDesign to insert the text you type into the selected text.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2023-2026 monokano";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2023-2027 monokano";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.5;
-				MARKETING_VERSION = 2.0.3;
+				MARKETING_VERSION = 2.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.tama-san.Indd-Mini-Edit";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -319,7 +319,7 @@
 				CODE_SIGN_ENTITLEMENTS = "Indd Mini-Edit/Indd Mini-Edit.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 28;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = C9U3E9EBLM;
 				ENABLE_APP_SANDBOX = NO;
@@ -329,13 +329,13 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Indd Mini-Edit sends Apple events to Adobe InDesign to insert the text you type into the selected text.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2023-2026 monokano";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2023-2027 monokano";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.5;
-				MARKETING_VERSION = 2.0.3;
+				MARKETING_VERSION = 2.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.tama-san.Indd-Mini-Edit";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;

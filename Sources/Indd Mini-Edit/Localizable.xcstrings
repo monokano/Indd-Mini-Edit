@@ -56,6 +56,28 @@
         }
       }
     },
+    "Check for Updates…": {
+      "comment": "Context menu",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートを確認…"
+          }
+        }
+      }
+    },
+    "Check your internet connection, or try again later.": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インターネット接続を確認するか、しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
+    },
     "Close": {
       "comment": "File menu",
       "localizations": {
@@ -107,6 +129,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "InDesignにテキストを送れませんでした"
+          }
+        }
+      }
+    },
+    "Couldn’t check for updates.": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートを確認できませんでした。"
           }
         }
       }
@@ -232,6 +265,17 @@
         }
       }
     },
+    "Later": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あとで"
+          }
+        }
+      }
+    },
     "Load Auto-Saved Text": {
       "comment": "Context menu",
       "localizations": {
@@ -261,6 +305,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "ドキュメントでテキストが選択されていません"
+          }
+        }
+      }
+    },
+    "OK": {
+      "comment": "Alert button",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Open Download Page": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードページを開く"
           }
         }
       }
@@ -404,6 +470,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "取り消す"
+          }
+        }
+      }
+    },
+    "Version %@ is available.": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バージョン%@があります。"
+          }
+        }
+      }
+    },
+    "You have the latest version.": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新バージョンです。"
+          }
+        }
+      }
+    },
+    "You have version %@.": {
+      "comment": "Check for updates",
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お使いのバージョンは%@です。"
           }
         }
       }
