@@ -6,7 +6,7 @@ macOS用デスクトップアプリ
 
 ## ダウンロード
 
-[Indd-Mini-Edit-203.zip](https://github.com/monokano/Indd-Mini-Edit/releases/download/2.0.3/Indd-Mini-Edit-203.zip)
+[Indd-Mini-Edit-210.zip](https://github.com/monokano/Indd-Mini-Edit/releases/download/2.1.0/Indd-Mini-Edit-210.zip)
 <br>[更新内容](https://github.com/monokano/Indd-Mini-Edit/releases)
 
 ## 用途
